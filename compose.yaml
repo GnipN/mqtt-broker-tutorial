@@ -1,10 +1,30 @@
 services:
   mosquitto:
     image: eclipse-mosquitto
+    user: "1883:1883"
     volumes:
       - ./mosquitto/config/mosquitto.conf:/mosquitto/config/mosquitto.conf
+      - ./mosquitto/config/password.txt:/mosquitto/config/password.txt
       - ./mosquitto/data:/mosquitto/data/
       # - ./mosquitto/log/mosquitto.log:/mosquitto/log/mosquitto.log
+      - ./certs:/certs:ro
     ports:
       - 1883:1883
       - 9001:9001
+      - 8883:8883
+      - 9002:9002
+
+  homeassistant:
+    container_name: homeassistant
+    image: "ghcr.io/home-assistant/home-assistant:stable"
+    volumes:
+      - ./HAOS/config:/config
+      - ./HAOS/etc/localtime:/etc/localtime:ro
+      - ./HAOS/run/dbus:/run/dbus:ro
+    restart: unless-stopped
+    privileged: true
+    # network_mode: host
+    ports:
+      - 8123:8123
+    environment:
+      TZ: Europe/Amsterdam

@@ -1,0 +1,42 @@
+- id: '1769853238686'
+  alias: WaterOpen
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id:
+    - sensor.coe_garden_esp32_moisture
+    from:
+    to:
+  conditions:
+  - condition: numeric_state
+    entity_id: sensor.coe_garden_esp32_moisture
+    above: 0
+    below: 20
+  actions:
+  - action: valve.open_valve
+    metadata: {}
+    target:
+      entity_id: valve.coe_garden_esp32_water
+    data: {}
+  mode: single
+- id: '1769853353183'
+  alias: WaterClose
+  description: ''
+  triggers:
+  - trigger: state
+    entity_id:
+    - sensor.coe_garden_esp32_moisture
+    from:
+    to:
+  conditions:
+  - condition: numeric_state
+    entity_id: sensor.coe_floor4_room402_esp32_humidity
+    above: 50
+    below: 100
+  actions:
+  - action: valve.close_valve
+    metadata: {}
+    target:
+      entity_id: valve.coe_garden_esp32_water
+    data: {}
+  mode: single

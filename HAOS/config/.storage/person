@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "minor_version": 1,
+  "key": "person",
+  "data": {
+    "items": [
+      {
+        "id": "nattapon",
+        "name": "Home Assistant Example",
+        "user_id": "6fca681ac01b4a57b6f8ce8c7130fccd",
+        "device_trackers": [],
+        "picture": null
+      }
+    ]
+  }
+}
