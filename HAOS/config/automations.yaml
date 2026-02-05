@@ -30,7 +30,7 @@
     to:
   conditions:
   - condition: numeric_state
-    entity_id: sensor.coe_floor4_room402_esp32_humidity
+    entity_id: sensor.coe_garden_esp32_moisture
     above: 50
     below: 100
   actions:

@@ -2,5 +2,1653 @@
   "version": 1,
   "minor_version": 1,
   "key": "trace.saved_traces",
-  "data": {}
+  "data": {
+    "automation.1769853238686": [
+      {
+        "extended_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "594d74450454b65a6e109d4f6f3a9dc4",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:23.814569+00:00",
+            "finish": "2026-02-05T13:22:23.814959+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-02-05T13:22:23.814715+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.wateropen",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853238686",
+                      "last_triggered": "2026-02-05T13:22:18.004326+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterOpen"
+                    },
+                    "last_changed": "2026-02-05T12:40:25.511420+00:00",
+                    "last_reported": "2026-02-05T13:22:18.005987+00:00",
+                    "last_updated": "2026-02-05T13:22:18.005987+00:00",
+                    "context": {
+                      "id": "01KGPZFGRMZ4JJB2ZZ2DSXQ082",
+                      "parent_id": "01KGPZFGRKBAF7DD4ND28W3SPW",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "sensor.coe_garden_esp32_moisture",
+                    "from_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "0",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:18.003656+00:00",
+                      "last_reported": "2026-02-05T13:22:18.003656+00:00",
+                      "last_updated": "2026-02-05T13:22:18.003656+00:00",
+                      "context": {
+                        "id": "01KGPZFGRKBAF7DD4ND28W3SPW",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "67",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:23.814160+00:00",
+                      "last_reported": "2026-02-05T13:22:23.814160+00:00",
+                      "last_updated": "2026-02-05T13:22:23.814160+00:00",
+                      "context": {
+                        "id": "01KGPZFPE6FVEB36JS01Z8FNB7",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of sensor.coe_garden_esp32_moisture"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-02-05T13:22:23.814762+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-02-05T13:22:23.814788+00:00",
+                "result": {
+                  "result": false,
+                  "state": 67.0,
+                  "wanted_state_below": 20.0
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853238686",
+            "alias": "WaterOpen",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_garden_esp32_moisture",
+                "above": -0.1,
+                "below": 20
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.open_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZFPE6S6Q79JNZGKSN3G42",
+            "parent_id": "01KGPZFPE6FVEB36JS01Z8FNB7",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "594d74450454b65a6e109d4f6f3a9dc4",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:23.814569+00:00",
+            "finish": "2026-02-05T13:22:23.814959+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "79921cb94916ac2be3e1636906d46355",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-02-05T13:22:26.673575+00:00",
+            "finish": "2026-02-05T13:22:26.677224+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-02-05T13:22:26.673627+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.wateropen",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853238686",
+                      "last_triggered": "2026-02-05T13:22:18.004326+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterOpen"
+                    },
+                    "last_changed": "2026-02-05T12:40:25.511420+00:00",
+                    "last_reported": "2026-02-05T13:22:18.005987+00:00",
+                    "last_updated": "2026-02-05T13:22:18.005987+00:00",
+                    "context": {
+                      "id": "01KGPZFGRMZ4JJB2ZZ2DSXQ082",
+                      "parent_id": "01KGPZFGRKBAF7DD4ND28W3SPW",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "sensor.coe_garden_esp32_moisture",
+                    "from_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "67",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:23.814160+00:00",
+                      "last_reported": "2026-02-05T13:22:23.814160+00:00",
+                      "last_updated": "2026-02-05T13:22:23.814160+00:00",
+                      "context": {
+                        "id": "01KGPZFPE6FVEB36JS01Z8FNB7",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "0",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:26.673275+00:00",
+                      "last_reported": "2026-02-05T13:22:26.673275+00:00",
+                      "last_updated": "2026-02-05T13:22:26.673275+00:00",
+                      "context": {
+                        "id": "01KGPZFS7H9BAK7AYY01GQG92B",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of sensor.coe_garden_esp32_moisture"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-02-05T13:22:26.673657+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-02-05T13:22:26.673677+00:00",
+                "result": {
+                  "result": true,
+                  "state": 0.0
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-02-05T13:22:26.673935+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KGPZFS7H5T71PTPVCRJP5HY9",
+                    "parent_id": "01KGPZFS7H9BAK7AYY01GQG92B",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "valve",
+                    "service": "open_valve",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "valve.coe_garden_esp32_water"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853238686",
+            "alias": "WaterOpen",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_garden_esp32_moisture",
+                "above": -0.1,
+                "below": 20
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.open_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZFS7H5T71PTPVCRJP5HY9",
+            "parent_id": "01KGPZFS7H9BAK7AYY01GQG92B",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "79921cb94916ac2be3e1636906d46355",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-02-05T13:22:26.673575+00:00",
+            "finish": "2026-02-05T13:22:26.677224+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "89457506f21bdd96deb9091b241574dd",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:45.322364+00:00",
+            "finish": "2026-02-05T13:22:45.322653+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-02-05T13:22:45.322503+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.wateropen",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853238686",
+                      "last_triggered": "2026-02-05T13:22:26.673778+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterOpen"
+                    },
+                    "last_changed": "2026-02-05T12:40:25.511420+00:00",
+                    "last_reported": "2026-02-05T13:22:26.676190+00:00",
+                    "last_updated": "2026-02-05T13:22:26.676190+00:00",
+                    "context": {
+                      "id": "01KGPZFS7H5T71PTPVCRJP5HY9",
+                      "parent_id": "01KGPZFS7H9BAK7AYY01GQG92B",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "sensor.coe_garden_esp32_moisture",
+                    "from_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "0",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:26.673275+00:00",
+                      "last_reported": "2026-02-05T13:22:26.673275+00:00",
+                      "last_updated": "2026-02-05T13:22:26.673275+00:00",
+                      "context": {
+                        "id": "01KGPZFS7H9BAK7AYY01GQG92B",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "69",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:45.321963+00:00",
+                      "last_reported": "2026-02-05T13:22:45.321963+00:00",
+                      "last_updated": "2026-02-05T13:22:45.321963+00:00",
+                      "context": {
+                        "id": "01KGPZGBE9R34E2KPFGV8ZB1PK",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of sensor.coe_garden_esp32_moisture"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-02-05T13:22:45.322549+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-02-05T13:22:45.322575+00:00",
+                "result": {
+                  "result": false,
+                  "state": 69.0,
+                  "wanted_state_below": 20.0
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853238686",
+            "alias": "WaterOpen",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_garden_esp32_moisture",
+                "above": -0.1,
+                "below": 20
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.open_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZGBEAP59HHZX8RC9RKBFN",
+            "parent_id": "01KGPZGBE9R34E2KPFGV8ZB1PK",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "89457506f21bdd96deb9091b241574dd",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:45.322364+00:00",
+            "finish": "2026-02-05T13:22:45.322653+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "a48fac233019b85f4050e6056e4fa2b6",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:48.265096+00:00",
+            "finish": "2026-02-05T13:22:48.265245+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-02-05T13:22:48.265150+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.wateropen",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853238686",
+                      "last_triggered": "2026-02-05T13:22:26.673778+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterOpen"
+                    },
+                    "last_changed": "2026-02-05T12:40:25.511420+00:00",
+                    "last_reported": "2026-02-05T13:22:26.676190+00:00",
+                    "last_updated": "2026-02-05T13:22:26.676190+00:00",
+                    "context": {
+                      "id": "01KGPZFS7H5T71PTPVCRJP5HY9",
+                      "parent_id": "01KGPZFS7H9BAK7AYY01GQG92B",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "sensor.coe_garden_esp32_moisture",
+                    "from_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "69",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:45.321963+00:00",
+                      "last_reported": "2026-02-05T13:22:45.321963+00:00",
+                      "last_updated": "2026-02-05T13:22:45.321963+00:00",
+                      "context": {
+                        "id": "01KGPZGBE9R34E2KPFGV8ZB1PK",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "71",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:48.264291+00:00",
+                      "last_reported": "2026-02-05T13:22:48.264291+00:00",
+                      "last_updated": "2026-02-05T13:22:48.264291+00:00",
+                      "context": {
+                        "id": "01KGPZGEA8Y3XVJTY4SWPFH5QY",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of sensor.coe_garden_esp32_moisture"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-02-05T13:22:48.265184+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-02-05T13:22:48.265203+00:00",
+                "result": {
+                  "result": false,
+                  "state": 71.0,
+                  "wanted_state_below": 20.0
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853238686",
+            "alias": "WaterOpen",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_garden_esp32_moisture",
+                "above": -0.1,
+                "below": 20
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.open_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZGEA91354XA08R4DT35MF",
+            "parent_id": "01KGPZGEA8Y3XVJTY4SWPFH5QY",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "a48fac233019b85f4050e6056e4fa2b6",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:48.265096+00:00",
+            "finish": "2026-02-05T13:22:48.265245+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "4a469584be11cc919bcecbf74648ef09",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-02-05T13:22:51.114543+00:00",
+            "finish": "2026-02-05T13:22:51.117426+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-02-05T13:22:51.114629+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.wateropen",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853238686",
+                      "last_triggered": "2026-02-05T13:22:26.673778+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterOpen"
+                    },
+                    "last_changed": "2026-02-05T12:40:25.511420+00:00",
+                    "last_reported": "2026-02-05T13:22:26.676190+00:00",
+                    "last_updated": "2026-02-05T13:22:26.676190+00:00",
+                    "context": {
+                      "id": "01KGPZFS7H5T71PTPVCRJP5HY9",
+                      "parent_id": "01KGPZFS7H9BAK7AYY01GQG92B",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "sensor.coe_garden_esp32_moisture",
+                    "from_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "71",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:48.264291+00:00",
+                      "last_reported": "2026-02-05T13:22:48.264291+00:00",
+                      "last_updated": "2026-02-05T13:22:48.264291+00:00",
+                      "context": {
+                        "id": "01KGPZGEA8Y3XVJTY4SWPFH5QY",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "0",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:51.113476+00:00",
+                      "last_reported": "2026-02-05T13:22:51.113476+00:00",
+                      "last_updated": "2026-02-05T13:22:51.113476+00:00",
+                      "context": {
+                        "id": "01KGPZGH39JQFFVKHGFAJXMYZZ",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of sensor.coe_garden_esp32_moisture"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-02-05T13:22:51.114666+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-02-05T13:22:51.114687+00:00",
+                "result": {
+                  "result": true,
+                  "state": 0.0
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-02-05T13:22:51.115006+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KGPZGH3A8R45GXD1G9NQK2XM",
+                    "parent_id": "01KGPZGH39JQFFVKHGFAJXMYZZ",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "valve",
+                    "service": "open_valve",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "valve.coe_garden_esp32_water"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853238686",
+            "alias": "WaterOpen",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_garden_esp32_moisture",
+                "above": -0.1,
+                "below": 20
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.open_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZGH3A8R45GXD1G9NQK2XM",
+            "parent_id": "01KGPZGH39JQFFVKHGFAJXMYZZ",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "4a469584be11cc919bcecbf74648ef09",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-02-05T13:22:51.114543+00:00",
+            "finish": "2026-02-05T13:22:51.117426+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853238686",
+          "trigger": "state of sensor.coe_garden_esp32_moisture"
+        }
+      }
+    ],
+    "automation.1769853353183": [
+      {
+        "extended_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "b6e8a8176ed41c82064517f24e97af19",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:26.674589+00:00",
+            "finish": "2026-02-05T13:22:26.674699+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": "state of sensor.coe_garden_esp32_moisture",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-02-05T13:22:26.674629+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.waterclose",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853353183",
+                      "last_triggered": "2026-02-05T13:11:44.338630+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterClose"
+                    },
+                    "last_changed": "2026-02-05T13:20:06.794557+00:00",
+                    "last_reported": "2026-02-05T13:20:06.794557+00:00",
+                    "last_updated": "2026-02-05T13:20:06.794557+00:00",
+                    "context": {
+                      "id": "01KGPZBGMADEAPW6SD82GJ9HK4",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "sensor.coe_garden_esp32_moisture",
+                    "from_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "67",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:23.814160+00:00",
+                      "last_reported": "2026-02-05T13:22:23.814160+00:00",
+                      "last_updated": "2026-02-05T13:22:23.814160+00:00",
+                      "context": {
+                        "id": "01KGPZFPE6FVEB36JS01Z8FNB7",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "0",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:26.673275+00:00",
+                      "last_reported": "2026-02-05T13:22:26.673275+00:00",
+                      "last_updated": "2026-02-05T13:22:26.673275+00:00",
+                      "context": {
+                        "id": "01KGPZFS7H9BAK7AYY01GQG92B",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of sensor.coe_garden_esp32_moisture"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-02-05T13:22:26.674652+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-02-05T13:22:26.674668+00:00",
+                "result": {
+                  "result": false,
+                  "state": 48.5,
+                  "wanted_state_above": 50.0
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853353183",
+            "alias": "WaterClose",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_floor4_room402_esp32_humidity",
+                "above": 50,
+                "below": 100
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.close_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZFS7JD7GXF5F3W7QZ5DR1",
+            "parent_id": "01KGPZFS7H9BAK7AYY01GQG92B",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "b6e8a8176ed41c82064517f24e97af19",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:26.674589+00:00",
+            "finish": "2026-02-05T13:22:26.674699+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": "state of sensor.coe_garden_esp32_moisture"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "fabb9ddc1c527914dd1d07c5061f46e6",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:45.322709+00:00",
+            "finish": "2026-02-05T13:22:45.322875+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": "state of sensor.coe_garden_esp32_moisture",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-02-05T13:22:45.322746+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.waterclose",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853353183",
+                      "last_triggered": "2026-02-05T13:11:44.338630+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterClose"
+                    },
+                    "last_changed": "2026-02-05T13:20:06.794557+00:00",
+                    "last_reported": "2026-02-05T13:20:06.794557+00:00",
+                    "last_updated": "2026-02-05T13:20:06.794557+00:00",
+                    "context": {
+                      "id": "01KGPZBGMADEAPW6SD82GJ9HK4",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "sensor.coe_garden_esp32_moisture",
+                    "from_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "0",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:26.673275+00:00",
+                      "last_reported": "2026-02-05T13:22:26.673275+00:00",
+                      "last_updated": "2026-02-05T13:22:26.673275+00:00",
+                      "context": {
+                        "id": "01KGPZFS7H9BAK7AYY01GQG92B",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "69",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:45.321963+00:00",
+                      "last_reported": "2026-02-05T13:22:45.321963+00:00",
+                      "last_updated": "2026-02-05T13:22:45.321963+00:00",
+                      "context": {
+                        "id": "01KGPZGBE9R34E2KPFGV8ZB1PK",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of sensor.coe_garden_esp32_moisture"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-02-05T13:22:45.322767+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-02-05T13:22:45.322784+00:00",
+                "result": {
+                  "result": false,
+                  "state": 48.6,
+                  "wanted_state_above": 50.0
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853353183",
+            "alias": "WaterClose",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_floor4_room402_esp32_humidity",
+                "above": 50,
+                "below": 100
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.close_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZGBEAK1XB84PWR16EZ5J8",
+            "parent_id": "01KGPZGBE9R34E2KPFGV8ZB1PK",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "fabb9ddc1c527914dd1d07c5061f46e6",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:45.322709+00:00",
+            "finish": "2026-02-05T13:22:45.322875+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": "state of sensor.coe_garden_esp32_moisture"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "5db7ead414067739c835b06146c7eed0",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:48.265288+00:00",
+            "finish": "2026-02-05T13:22:48.265367+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": "state of sensor.coe_garden_esp32_moisture",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-02-05T13:22:48.265315+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.waterclose",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853353183",
+                      "last_triggered": "2026-02-05T13:11:44.338630+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterClose"
+                    },
+                    "last_changed": "2026-02-05T13:20:06.794557+00:00",
+                    "last_reported": "2026-02-05T13:20:06.794557+00:00",
+                    "last_updated": "2026-02-05T13:20:06.794557+00:00",
+                    "context": {
+                      "id": "01KGPZBGMADEAPW6SD82GJ9HK4",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "sensor.coe_garden_esp32_moisture",
+                    "from_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "69",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:45.321963+00:00",
+                      "last_reported": "2026-02-05T13:22:45.321963+00:00",
+                      "last_updated": "2026-02-05T13:22:45.321963+00:00",
+                      "context": {
+                        "id": "01KGPZGBE9R34E2KPFGV8ZB1PK",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "71",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:48.264291+00:00",
+                      "last_reported": "2026-02-05T13:22:48.264291+00:00",
+                      "last_updated": "2026-02-05T13:22:48.264291+00:00",
+                      "context": {
+                        "id": "01KGPZGEA8Y3XVJTY4SWPFH5QY",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of sensor.coe_garden_esp32_moisture"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-02-05T13:22:48.265331+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-02-05T13:22:48.265344+00:00",
+                "result": {
+                  "result": false,
+                  "state": 48.7,
+                  "wanted_state_above": 50.0
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853353183",
+            "alias": "WaterClose",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_floor4_room402_esp32_humidity",
+                "above": 50,
+                "below": 100
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.close_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZGEA91F224YJ9A2NJTXWS",
+            "parent_id": "01KGPZGEA8Y3XVJTY4SWPFH5QY",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "5db7ead414067739c835b06146c7eed0",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:48.265288+00:00",
+            "finish": "2026-02-05T13:22:48.265367+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": "state of sensor.coe_garden_esp32_moisture"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "cd99295f7bfd0d17f13ec856679a9000",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:51.115770+00:00",
+            "finish": "2026-02-05T13:22:51.115934+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": "state of sensor.coe_garden_esp32_moisture",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-02-05T13:22:51.115853+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.waterclose",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853353183",
+                      "last_triggered": "2026-02-05T13:11:44.338630+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterClose"
+                    },
+                    "last_changed": "2026-02-05T13:20:06.794557+00:00",
+                    "last_reported": "2026-02-05T13:20:06.794557+00:00",
+                    "last_updated": "2026-02-05T13:20:06.794557+00:00",
+                    "context": {
+                      "id": "01KGPZBGMADEAPW6SD82GJ9HK4",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "sensor.coe_garden_esp32_moisture",
+                    "from_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "71",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:48.264291+00:00",
+                      "last_reported": "2026-02-05T13:22:48.264291+00:00",
+                      "last_updated": "2026-02-05T13:22:48.264291+00:00",
+                      "context": {
+                        "id": "01KGPZGEA8Y3XVJTY4SWPFH5QY",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.coe_garden_esp32_moisture",
+                      "state": "0",
+                      "attributes": {
+                        "state_class": "measurement",
+                        "unit_of_measurement": "%",
+                        "device_class": "moisture",
+                        "friendly_name": "CoE/garden/esp32 Moisture"
+                      },
+                      "last_changed": "2026-02-05T13:22:51.113476+00:00",
+                      "last_reported": "2026-02-05T13:22:51.113476+00:00",
+                      "last_updated": "2026-02-05T13:22:51.113476+00:00",
+                      "context": {
+                        "id": "01KGPZGH39JQFFVKHGFAJXMYZZ",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of sensor.coe_garden_esp32_moisture"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-02-05T13:22:51.115880+00:00",
+                "result": {
+                  "result": false
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-02-05T13:22:51.115897+00:00",
+                "result": {
+                  "result": false,
+                  "state": 48.6,
+                  "wanted_state_above": 50.0
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853353183",
+            "alias": "WaterClose",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_floor4_room402_esp32_humidity",
+                "above": 50,
+                "below": 100
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.close_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZGH3B0DMTSTT0TE897MH7",
+            "parent_id": "01KGPZGH39JQFFVKHGFAJXMYZZ",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "condition/0/entity_id/0",
+          "run_id": "cd99295f7bfd0d17f13ec856679a9000",
+          "state": "stopped",
+          "script_execution": "failed_conditions",
+          "timestamp": {
+            "start": "2026-02-05T13:22:51.115770+00:00",
+            "finish": "2026-02-05T13:22:51.115934+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": "state of sensor.coe_garden_esp32_moisture"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "299bfa86bc12803a151b97289dfb7883",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-02-05T13:23:04.217963+00:00",
+            "finish": "2026-02-05T13:23:04.219936+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": null,
+          "trace": {
+            "trigger": [
+              {
+                "path": "trigger",
+                "timestamp": "2026-02-05T13:23:04.218010+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.waterclose",
+                    "state": "on",
+                    "attributes": {
+                      "id": "1769853353183",
+                      "last_triggered": "2026-02-05T13:11:44.338630+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "WaterClose"
+                    },
+                    "last_changed": "2026-02-05T13:20:06.794557+00:00",
+                    "last_reported": "2026-02-05T13:20:06.794557+00:00",
+                    "last_updated": "2026-02-05T13:20:06.794557+00:00",
+                    "context": {
+                      "id": "01KGPZBGMADEAPW6SD82GJ9HK4",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "platform": null
+                  }
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-02-05T13:23:04.218219+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KGPZGXWSD6SY2EQNP7BY1CBW",
+                    "parent_id": "01KGPZGXWS1MNVR6KDK4ZGR1N3",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "valve",
+                    "service": "close_valve",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "valve.coe_garden_esp32_water"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "1769853353183",
+            "alias": "WaterClose",
+            "description": "",
+            "triggers": [
+              {
+                "trigger": "state",
+                "entity_id": [
+                  "sensor.coe_garden_esp32_moisture"
+                ],
+                "from": null,
+                "to": null
+              }
+            ],
+            "conditions": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.coe_floor4_room402_esp32_humidity",
+                "above": 50,
+                "below": 100
+              }
+            ],
+            "actions": [
+              {
+                "action": "valve.close_valve",
+                "metadata": {},
+                "target": {
+                  "entity_id": "valve.coe_garden_esp32_water"
+                },
+                "data": {}
+              }
+            ],
+            "mode": "single"
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KGPZGXWSD6SY2EQNP7BY1CBW",
+            "parent_id": "01KGPZGXWS1MNVR6KDK4ZGR1N3",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "299bfa86bc12803a151b97289dfb7883",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-02-05T13:23:04.217963+00:00",
+            "finish": "2026-02-05T13:23:04.219936+00:00"
+          },
+          "domain": "automation",
+          "item_id": "1769853353183",
+          "trigger": null
+        }
+      }
+    ]
+  }
 }
