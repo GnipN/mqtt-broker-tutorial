@@ -103,6 +103,23 @@
         "expire_at": 1777629192.511893,
         "credential_id": "fd228d19bf9a4ffe9f7daabb09db8ffb",
         "version": "2026.1.2"
+      },
+      {
+        "id": "93402b776b0f4aa6bdbf7d4186268f2c",
+        "user_id": "6fca681ac01b4a57b6f8ce8c7130fccd",
+        "client_id": "http://localhost:8123/",
+        "client_name": null,
+        "client_icon": null,
+        "token_type": "normal",
+        "created_at": "2026-02-05T10:03:34.339640+00:00",
+        "access_token_expiration": 1800.0,
+        "token": "b20fc1da4eae199bd57f4458830a74a654ed4b25bd38ffcbf0408aa78cbc17c141c395a20d3ce0fbccbfa220ce14a57f1a00e714c7c0feb689618fb2f9bb21b3",
+        "jwt_key": "e61760f753024b126b18bc01541329a19aa460b38faf470da43d8fe36388bcfa63125771af0d3c6d7584ece1d6addc617f5fefae04d57c6410d0a7e42a3979eb",
+        "last_used_at": "2026-02-05T11:59:07.820709+00:00",
+        "last_used_ip": "172.18.0.1",
+        "expire_at": 1778068747.820709,
+        "credential_id": "fd228d19bf9a4ffe9f7daabb09db8ffb",
+        "version": "2026.1.2"
       }
     ]
   }

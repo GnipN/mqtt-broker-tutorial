@@ -4,61 +4,66 @@
   "key": "core.restore_state",
   "data": [
     {
-      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-01-31T09:21:30.032264+00:00","last_reported":"2026-01-31T09:21:30.032264+00:00","last_updated":"2026-01-31T09:21:30.032264+00:00","context":{"id":"01KG9NQ0DGBF2NNX4CYTRXENA1","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"conversation.home_assistant","state":"unknown","attributes":{"friendly_name":"Home Assistant","supported_features":1},"last_changed":"2026-02-05T10:03:13.018425+00:00","last_reported":"2026-02-05T10:03:13.018425+00:00","last_updated":"2026-02-05T10:03:13.018425+00:00","context":{"id":"01KGPM2ZQTZBY39Y9THZXJVJJD","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-01-31T09:54:19.663645+00:00"
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
     },
     {
-      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatic backup"},"last_changed":"2026-01-31T09:21:30.111022+00:00","last_reported":"2026-01-31T09:21:30.111022+00:00","last_updated":"2026-01-31T09:21:30.111022+00:00","context":{"id":"01KG9NQ0FZKE55GF7JYXCXGKGJ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"event.backup_automatic_backup","state":"unknown","attributes":{"event_types":["completed","failed","in_progress"],"event_type":null,"friendly_name":"Backup Automatic backup"},"last_changed":"2026-02-05T10:03:13.083743+00:00","last_reported":"2026-02-05T10:03:13.083743+00:00","last_updated":"2026-02-05T10:03:13.083743+00:00","context":{"id":"01KGPM2ZSVHGGKRZJCWC869XS3","parent_id":null,"user_id":null}},
       "extra_data": {
         "last_event_type": null,
         "last_event_attributes": null
       },
-      "last_seen": "2026-01-31T09:54:19.663645+00:00"
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
     },
     {
-      "state": {"entity_id":"person.nattapon","state":"unknown","attributes":{"editable":true,"id":"nattapon","device_trackers":[],"user_id":"6fca681ac01b4a57b6f8ce8c7130fccd","friendly_name":"Home Assistant Example"},"last_changed":"2026-01-31T09:21:30.493057+00:00","last_reported":"2026-01-31T09:21:36.094918+00:00","last_updated":"2026-01-31T09:21:36.094918+00:00","context":{"id":"01KG9NQ6AY5EMBP92NQXVH9M03","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"person.nattapon","state":"unknown","attributes":{"editable":true,"id":"nattapon","device_trackers":[],"user_id":"6fca681ac01b4a57b6f8ce8c7130fccd","friendly_name":"Home Assistant Example"},"last_changed":"2026-02-05T10:03:13.453105+00:00","last_reported":"2026-02-05T10:03:19.050196+00:00","last_updated":"2026-02-05T10:03:19.050196+00:00","context":{"id":"01KGPM35MA3XNCP1BYZYED1QHZ","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-01-31T09:54:19.663645+00:00"
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
     },
     {
-      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-01-31T09:21:31.147457+00:00","last_reported":"2026-01-31T09:21:31.147457+00:00","last_updated":"2026-01-31T09:21:31.147457+00:00","context":{"id":"01KG9NQ1GB2NZ2SDJ5GCN4RM6D","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"automation.wateropen","state":"on","attributes":{"id":"1769853238686","last_triggered":null,"mode":"single","current":0,"friendly_name":"WaterOpen"},"last_changed":"2026-02-05T10:03:13.543437+00:00","last_reported":"2026-02-05T10:03:13.543437+00:00","last_updated":"2026-02-05T10:03:13.543437+00:00","context":{"id":"01KGPM3087Z5BVBX4NWMCHZWT6","parent_id":null,"user_id":null}},
       "extra_data": null,
-      "last_seen": "2026-01-31T09:54:19.663645+00:00"
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
     },
     {
-      "state": {"entity_id":"sensor.coe_floor4_room402_esp32_humidity","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","device_class":"humidity","friendly_name":"CoE/floor4/room402/esp32 Humidity"},"last_changed":"2026-01-31T09:50:16.162542+00:00","last_reported":"2026-01-31T09:50:16.162542+00:00","last_updated":"2026-01-31T09:50:16.162542+00:00","context":{"id":"01KG9QBP320ZJVNB2KHWJ1K71A","parent_id":null,"user_id":null}},
-      "extra_data": {
-        "native_value": null,
-        "native_unit_of_measurement": "%"
-      },
-      "last_seen": "2026-01-31T09:54:19.663645+00:00"
+      "state": {"entity_id":"automation.waterclose","state":"on","attributes":{"id":"1769853353183","last_triggered":"2026-02-05T12:23:29.592941+00:00","mode":"single","current":0,"friendly_name":"WaterClose"},"last_changed":"2026-02-05T10:03:13.543513+00:00","last_reported":"2026-02-05T12:23:29.594665+00:00","last_updated":"2026-02-05T12:23:29.594665+00:00","context":{"id":"01KGPW3V1RHS3QWWQ55Y16B9ED","parent_id":"01KGPW3V1R0E3BKSQRTB8VACDE","user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
     },
     {
-      "state": {"entity_id":"sensor.coe_floor4_room402_esp32_temperature","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"°C","device_class":"temperature","friendly_name":"CoE/floor4/room402/esp32 Temperature"},"last_changed":"2026-01-31T09:50:16.162645+00:00","last_reported":"2026-01-31T09:50:16.162645+00:00","last_updated":"2026-01-31T09:50:16.162645+00:00","context":{"id":"01KG9QBP325558CNR0XW3R2FXZ","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"tts.google_translate_en_com","state":"unknown","attributes":{"friendly_name":"Google Translate en com"},"last_changed":"2026-02-05T10:03:13.825586+00:00","last_reported":"2026-02-05T10:03:13.825586+00:00","last_updated":"2026-02-05T10:03:13.825586+00:00","context":{"id":"01KGPM30H103EVHE8YJDNAPGBV","parent_id":null,"user_id":null}},
+      "extra_data": null,
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
+    },
+    {
+      "state": {"entity_id":"light.coe_floor4_room402_esp32_light","state":"off","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"friendly_name":"CoE/floor4/room402/esp32 Light","supported_features":0},"last_changed":"2026-02-05T11:12:26.269370+00:00","last_reported":"2026-02-05T11:12:26.269370+00:00","last_updated":"2026-02-05T11:12:26.269370+00:00","context":{"id":"01KGPR1QKNRVTM513GD9PT1SX3","parent_id":null,"user_id":"6fca681ac01b4a57b6f8ce8c7130fccd"}},
+      "extra_data": null,
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
+    },
+    {
+      "state": {"entity_id":"sensor.coe_floor4_room402_esp32_temperature","state":"25.4","attributes":{"state_class":"measurement","unit_of_measurement":"°C","device_class":"temperature","friendly_name":"CoE/floor4/room402/esp32 Temperature"},"last_changed":"2026-02-05T12:23:12.091299+00:00","last_reported":"2026-02-05T12:23:12.091299+00:00","last_updated":"2026-02-05T12:23:12.091299+00:00","context":{"id":"01KGPW39YV87XARTMMQWDAKCR2","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": null,
+        "native_value": "25.4",
         "native_unit_of_measurement": "°C"
       },
-      "last_seen": "2026-01-31T09:54:19.663645+00:00"
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
     },
     {
-      "state": {"entity_id":"sensor.coe_garden_esp32_moisture","state":"unknown","attributes":{"state_class":"measurement","unit_of_measurement":"%","device_class":"moisture","friendly_name":"CoE/garden/esp32 Moisture"},"last_changed":"2026-01-31T09:50:16.162696+00:00","last_reported":"2026-01-31T09:50:16.162696+00:00","last_updated":"2026-01-31T09:50:16.162696+00:00","context":{"id":"01KG9QBP32CVYE76R7W4F9H0M0","parent_id":null,"user_id":null}},
+      "state": {"entity_id":"sensor.coe_floor4_room402_esp32_humidity","state":"51.4","attributes":{"state_class":"measurement","unit_of_measurement":"%","device_class":"humidity","friendly_name":"CoE/floor4/room402/esp32 Humidity"},"last_changed":"2026-02-05T12:23:12.192339+00:00","last_reported":"2026-02-05T12:23:12.192339+00:00","last_updated":"2026-02-05T12:23:12.192339+00:00","context":{"id":"01KGPW3A20YS9NAD8HKYM9W0EM","parent_id":null,"user_id":null}},
       "extra_data": {
-        "native_value": null,
+        "native_value": "51.4",
         "native_unit_of_measurement": "%"
       },
-      "last_seen": "2026-01-31T09:54:19.663645+00:00"
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
     },
     {
-      "state": {"entity_id":"light.coe_floor4_room402_esp32_light","state":"unknown","attributes":{"supported_color_modes":["onoff"],"color_mode":null,"friendly_name":"CoE/floor4/room402/esp32 Light","supported_features":0},"last_changed":"2026-01-31T09:50:16.162825+00:00","last_reported":"2026-01-31T09:50:16.162825+00:00","last_updated":"2026-01-31T09:50:16.162825+00:00","context":{"id":"01KG9QBP32QQQ10YP132G2QZNS","parent_id":null,"user_id":null}},
-      "extra_data": null,
-      "last_seen": "2026-01-31T09:54:19.663645+00:00"
-    },
-    {
-      "state": {"entity_id":"automation.wateropen","state":"on","attributes":{"id":"1769853238686","last_triggered":null,"mode":"single","current":0,"friendly_name":"WaterOpen"},"last_changed":"2026-01-31T09:54:05.922248+00:00","last_reported":"2026-01-31T09:54:05.922358+00:00","last_updated":"2026-01-31T09:54:05.922248+00:00","context":{"id":"01KG9QJPF2NAB267KDHRPAS34P","parent_id":null,"user_id":null}},
-      "extra_data": null,
-      "last_seen": "2026-01-31T09:54:19.663645+00:00"
+      "state": {"entity_id":"sensor.coe_garden_esp32_moisture","state":"41","attributes":{"state_class":"measurement","unit_of_measurement":"%","device_class":"moisture","friendly_name":"CoE/garden/esp32 Moisture"},"last_changed":"2026-02-05T12:23:29.592263+00:00","last_reported":"2026-02-05T12:23:29.592263+00:00","last_updated":"2026-02-05T12:23:29.592263+00:00","context":{"id":"01KGPW3V1R0E3BKSQRTB8VACDE","parent_id":null,"user_id":null}},
+      "extra_data": {
+        "native_value": "41",
+        "native_unit_of_measurement": "%"
+      },
+      "last_seen": "2026-02-05T12:23:29.678913+00:00"
     }
   ]
 }
